@@ -1,5 +1,3 @@
-"""Structural and self-created evaluation for the deterministic solution."""
-
 from __future__ import annotations
 
 import csv
