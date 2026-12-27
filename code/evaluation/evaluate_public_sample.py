@@ -1,5 +1,3 @@
-"""Evaluate the existing audit logic against the public 32-case sample."""
-
 from __future__ import annotations
 
 import csv
