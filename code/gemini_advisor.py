@@ -1,9 +1,3 @@
-"""Optional Gemini advisory reviewer for one case summary.
-
-The deterministic audit pipeline remains authoritative. This module is an
-explicitly invokedd second opinion and is never called by code/main.py.
-"""
-
 from __future__ import annotations
 
 import argparse
