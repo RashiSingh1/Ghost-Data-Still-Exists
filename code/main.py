@@ -1,5 +1,3 @@
-"""Deterministic deletion audit pipeline for Ghost Data Still Exists."""
-
 from __future__ import annotations
 
 import csv
